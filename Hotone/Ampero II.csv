@@ -1,0 +1,56 @@
+manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,cc_min_value,cc_max_value,cc_default_value,nrpn_msb,nrpn_lsb,nrpn_min_value,nrpn_max_value,nrpn_default_value,orientation,notes,usage
+Hotone,Ampero II,Patches,Bank MSB,"Bank select, followed by Program Change",0,,0,2,,,,,,,0-based,As printed in the manual. P01-1 to P32-4 use CC0=0 then PC 0-127. P33-1 to P64-4 use CC0=1 then PC 0-127. P65-1 to P75-4 use CC0=2 then PC 0-43.,0: Patches P01-1 to P32-4; 1: Patches P33-1 to P64-4; 2: Patches P65-1 to P75-4
+Hotone,Ampero II,Patches,Patch volume,,7,,0,100,,,,,,,0-based,,0~100: Patch volume
+Hotone,Ampero II,Expression pedal,Expression pedal (EXP 3),,11,,0,127,,,,,,,0-based,,0~127: Expression pedal (EXP 3)
+Hotone,Ampero II,Expression pedal,EXP 1/2 switch,,13,,0,127,,,,,,,0-based,Printed as EXP 1/2 Switch with values 0-63 Off and 64-127 On.,0-63: Off; 64-127: On
+Hotone,Ampero II,Quick access,Quick access para 1,,16,,0,127,,,,,,,0-based,Main menu only.,0~127: Quick access para 1
+Hotone,Ampero II,Quick access,Quick access para 1 step,Quick access para 1 parameter adjustment,17,,0,127,,,,,,,0-based,Main menu only.,0-63: Turn down by 1 step; 64-127: Turn up by 1 step
+Hotone,Ampero II,Quick access,Quick access para 2,,18,,0,127,,,,,,,0-based,Main menu only.,0~127: Quick access para 2
+Hotone,Ampero II,Quick access,Quick access para 2 step,Quick access para 2 parameter adjustment,19,,0,127,,,,,,,0-based,Main menu only.,0-63: Turn down by 1 step; 64-127: Turn up by 1 step
+Hotone,Ampero II,Quick access,Quick access para 3,,20,,0,127,,,,,,,0-based,Main menu only.,0~127: Quick access para 3
+Hotone,Ampero II,Quick access,Quick access para 3 step,Quick access para 3 parameter adjustment,21,,0,127,,,,,,,0-based,Main menu only.,0-63: Turn down by 1 step; 64-127: Turn up by 1 step
+Hotone,Ampero II,Patches,Bank down,,22,,0,127,,,,,,,0-based,,
+Hotone,Ampero II,Patches,Bank up,,23,,0,127,,,,,,,0-based,,
+Hotone,Ampero II,Patches,Pre-select menu,,24,,0,127,,,,,,,0-based,,
+Hotone,Ampero II,Scenes,Scene select,Choose a scene in the current patch,25,,1,4,,,,,,,0-based,,1: Scene 1; 2: Scene 2; 3: Scene 3; 4: Scene 4
+Hotone,Ampero II,Patches,Patch down,,26,,0,127,,,,,,,0-based,,
+Hotone,Ampero II,Patches,Patch up,,27,,0,127,,,,,,,0-based,,
+Hotone,Ampero II,System,Unit mode,,28,,0,127,,,,,,,0-based,,0-63: Patch mode; 64-127: Stomp mode
+Hotone,Ampero II,System,Main display mode,,29,,0,127,,,,,,,0-based,,0-63: Mode 1 (Patch mode) or Footswitch (Stomp mode); 64-127: Mode 2 (Patch mode) or FX Chain (Stomp mode)
+Hotone,Ampero II,Drum machine,Drum machine menu on/off,,36,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero II,Drum machine,Drum machine play/stop,,37,,0,127,,,,,,,0-based,,0-63: Stop; 64-127: Play
+Hotone,Ampero II,Drum machine,Drum machine rhythm type,,38,,1,100,,,,,,,0-based,,
+Hotone,Ampero II,Drum machine,Drum machine volume,,39,,0,100,,,,,,,0-based,,0~100: Drum machine volume
+Hotone,Ampero II,Effect slots,Slot A1 on/off,,48,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero II,Effect slots,Slot A2 on/off,,49,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero II,Effect slots,Slot A3 on/off,,50,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero II,Effect slots,Slot A4 on/off,,51,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero II,Effect slots,Slot A5 on/off,,52,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero II,Effect slots,Slot A6 on/off,,53,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero II,Effect slots,Slot B1 on/off,,54,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero II,Effect slots,Slot B2 on/off,,55,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero II,Effect slots,Slot B3 on/off,,56,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero II,Effect slots,Slot B4 on/off,,57,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero II,Effect slots,Slot B5 on/off,,58,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero II,Effect slots,Slot B6 on/off,,59,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero II,Tuner,Tuner on/off,,60,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero II,Looper,Looper menu on/off,,62,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero II,Looper,Looper rec/overdub,,63,,0,127,,,,,,,0-based,,
+Hotone,Ampero II,Looper,Looper play/stop,,64,,0,127,,,,,,,0-based,,0-63: Stop; 64-127: Play
+Hotone,Ampero II,Looper,Looper speed,,65,,0,127,,,,,,,0-based,,0-63: 1/2 speed; 64-127: Normal
+Hotone,Ampero II,Looper,Looper playback,,66,,0,127,,,,,,,0-based,,0-63: Reverse; 64-127: Normal
+Hotone,Ampero II,Looper,Looper undo/redo,,67,,0,127,,,,,,,0-based,,
+Hotone,Ampero II,Looper,Looper clear,,68,,0,127,,,,,,,0-based,,
+Hotone,Ampero II,Looper,Looper rec level,,69,,0,100,,,,,,,0-based,,0~100: Looper rec level
+Hotone,Ampero II,Looper,Looper loop level,,70,,0,100,,,,,,,0-based,,0~100: Looper loop level
+Hotone,Ampero II,Looper,Looper pre/post,,71,,0,127,,,,,,,0-based,,0-63: Post; 64-127: Pre
+Hotone,Ampero II,Looper,Looper A/B chain,,72,,0,127,,,,,,,0-based,,0-63: Chain A; 64-127: Chain B
+Hotone,Ampero II,Tempo,Tempo MSB,"Selects the tempo range, then CC 75 sets the tempo within it",74,,0,2,,,,,,,0-based,CC74=0 with CC75=40-127 gives 40-127 BPM. CC74=1 with CC75=0-127 gives 128-255 BPM. CC74=2 with CC75=0-44 gives 256-300 BPM.,0: 40-127 BPM; 1: 128-255 BPM; 2: 256-300 BPM
+Hotone,Ampero II,Tempo,Tempo LSB,Sets the tempo within the range selected by CC 74,75,,0,127,,,,,,,0-based,See CC 74 for the BPM mapping.,0~127: Tempo LSB
+Hotone,Ampero II,Tempo,Tap tempo,,76,,0,127,,,,,,,0-based,,
+Hotone,Ampero II,System,Screen lock/unlock,,77,,0,127,,,,,,,0-based,,0-63: Lock; 64-127: Unlock
+Hotone,Ampero II,System,Unit engage/bypass,,78,,0,2,,,,,,,0-based,,0: Analog bypass; 1: DSP bypass; 2: Engage
+Hotone,Ampero II,Footswitches,FS 1 effect slot on/off,,79,,0,127,,,,,,,0-based,,
+Hotone,Ampero II,Footswitches,FS 2 effect slot on/off,,80,,0,127,,,,,,,0-based,,
+Hotone,Ampero II,Footswitches,FS 3 effect slot on/off,,81,,0,127,,,,,,,0-based,,
+Hotone,Ampero II,Footswitches,FS 4 effect slot on/off,,82,,0,127,,,,,,,0-based,,

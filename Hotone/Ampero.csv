@@ -1,0 +1,45 @@
+manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,cc_min_value,cc_max_value,cc_default_value,nrpn_msb,nrpn_lsb,nrpn_min_value,nrpn_max_value,nrpn_default_value,orientation,notes,usage
+Hotone,Ampero,Patches,Bank MSB,"Bank select, followed by Program Change",0,,0,1,,,,,,,0-based,User patches use CC0=1 then PC 0-98. Factory patches use CC0=0 then PC 0-98.,0: Factory patches; 1: User patches
+Hotone,Ampero,Patches,Patch volume,,7,,0,100,,,,,,,0-based,,0~100: Patch volume
+Hotone,Ampero,Expression pedal,EXP 1,,11,,0,127,,,,,,,0-based,,0~127: EXP 1
+Hotone,Ampero,Expression pedal,EXP 1 on/off,,13,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero,Quick access,Quick access knob 1 MSB,,16,,0,127,,,,,,,0-based,Printed as a separate MSB/LSB pair on CC 16 and CC 17.,
+Hotone,Ampero,Quick access,Quick access knob 1 LSB,,17,,0,127,,,,,,,0-based,Printed as a separate MSB/LSB pair on CC 16 and CC 17.,
+Hotone,Ampero,Quick access,Quick access knob 2 MSB,,18,,0,127,,,,,,,0-based,Printed as a separate MSB/LSB pair on CC 18 and CC 19.,
+Hotone,Ampero,Quick access,Quick access knob 2 LSB,,19,,0,127,,,,,,,0-based,Printed as a separate MSB/LSB pair on CC 18 and CC 19.,
+Hotone,Ampero,Quick access,Quick access knob 3 MSB,,20,,0,127,,,,,,,0-based,Printed as a separate MSB/LSB pair on CC 20 and CC 21.,
+Hotone,Ampero,Quick access,Quick access knob 3 LSB,,21,,0,127,,,,,,,0-based,Printed as a separate MSB/LSB pair on CC 20 and CC 21.,
+Hotone,Ampero,Patches,Bank back,,22,,0,127,,,,,,,0-based,,
+Hotone,Ampero,Patches,Bank forward,,23,,0,127,,,,,,,0-based,,
+Hotone,Ampero,Patches,Patch back,,24,,0,127,,,,,,,0-based,,
+Hotone,Ampero,Patches,Patch forward,,25,,0,127,,,,,,,0-based,,
+Hotone,Ampero,Patches,Bank back (wait mode),,26,,0,127,,,,,,,0-based,,
+Hotone,Ampero,Patches,Bank forward (wait mode),,27,,0,127,,,,,,,0-based,,
+Hotone,Ampero,Modules,FX1 module on/off,,48,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero,Modules,FX2 module on/off,,49,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero,Modules,AMP module on/off,,50,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero,Modules,NR module on/off,,51,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero,Modules,CAB module on/off,,52,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero,Modules,EQ module on/off,,53,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero,Modules,FX3 module on/off,,54,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero,Modules,DLY module on/off,,55,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero,Modules,RVB module on/off,,56,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero,Tuner,Tuner on/off,,57,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero,Drum machine,Drum machine menu on/off,,58,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero,Drum machine,Drum machine play/stop,,59,,0,127,,,,,,,0-based,,0-63: Stop; 64-127: Play
+Hotone,Ampero,Drum machine,Drum machine rhythm type,,60,,0,99,,,,,,,0-based,,
+Hotone,Ampero,Drum machine,Drum machine volume,,61,,0,100,,,,,,,0-based,,0~100: Drum machine volume
+Hotone,Ampero,Looper,Looper on/off,,62,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Ampero,Looper,Looper record,,63,,0,127,,,,,,,0-based,,
+Hotone,Ampero,Looper,Looper play/stop,,64,,0,127,,,,,,,0-based,,0-63: Stop; 64-127: Play
+Hotone,Ampero,Looper,Looper tempo,,65,,0,127,,,,,,,0-based,,0-63: Half-speed; 64-127: Normal speed
+Hotone,Ampero,Looper,Looper playback status,,66,,0,127,,,,,,,0-based,,0-63: Reverse; 64-127: Normal
+Hotone,Ampero,Looper,Delete loop,,68,,0,127,,,,,,,0-based,,
+Hotone,Ampero,Looper,Looper recording volume,,69,,0,99,,,,,,,0-based,,0~99: Looper recording volume
+Hotone,Ampero,Looper,Looper playback volume,,70,,0,99,,,,,,,0-based,,0~99: Looper playback volume
+Hotone,Ampero,Looper,Looper placement,,71,,0,127,,,,,,,0-based,,0-63: Rear; 64-127: Front
+Hotone,Ampero,Footswitches,CTRL footswitch,,72,,0,127,,,,,,,0-based,,
+Hotone,Ampero,Tempo,Tempo MSB,"Selects the tempo range, then CC 74 sets the tempo within it",73,,0,1,,,,,,,0-based,CC73=0 with CC74=40-127 gives 40-127 BPM. CC73=1 with CC74=0-122 gives 128-250 BPM.,0: 40-127 BPM; 1: 128-250 BPM
+Hotone,Ampero,Tempo,Tempo LSB,Sets the tempo within the range selected by CC 73,74,,0,127,,,,,,,0-based,See CC 73 for the BPM mapping.,0~127: Tempo LSB
+Hotone,Ampero,Tempo,Tap tempo,,75,,0,127,,,,,,,0-based,,
+Hotone,Ampero,System,Device lock/unlock,,76,,0,127,,,,,,,0-based,,0-63: Lock; 64-127: Unlock

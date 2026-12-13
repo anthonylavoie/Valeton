@@ -1,0 +1,27 @@
+manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,cc_min_value,cc_max_value,cc_default_value,nrpn_msb,nrpn_lsb,nrpn_min_value,nrpn_max_value,nrpn_default_value,orientation,notes,usage
+Hotone,Pulze,Volume,Tone volume,,7,,0,100,,,,,,,0-based,,0~100: Tone volume
+Hotone,Pulze,Volume,Inst volume,,8,,0,100,,,,,,,0-based,,0~100: Inst volume
+Hotone,Pulze,Volume,Bluetooth volume,,9,,0,100,,,,,,,0-based,,0~100: Bluetooth volume
+Hotone,Pulze,Volume,Aux in volume,,10,,0,100,,,,,,,0-based,,0~100: Aux in volume
+Hotone,Pulze,Tones,Previous tone,,26,,0,127,,,,,,,0-based,,
+Hotone,Pulze,Tones,Next tone,,27,,0,127,,,,,,,0-based,,
+Hotone,Pulze,System,Main screen display,,28,,0,2,,,,,,,0-based,,0: Play mode; 1: Songlist mode; 2: Custom panel
+Hotone,Pulze,Modules,NR on/off,,45,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Pulze,Modules,PRE on/off,,46,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Pulze,Modules,AMP on/off,,47,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Pulze,Modules,CAB on/off,,48,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Pulze,Modules,EQ on/off,,49,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Pulze,Modules,FX1 on/off,,50,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Pulze,Modules,FX2 on/off,,51,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Pulze,Tuner,Tuner on/off,,55,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Pulze,Drum machine,Drum menu on/off,,60,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Pulze,Drum machine,Drum play/stop,,61,,0,127,,,,,,,0-based,,0-63: Stop; 64-127: Play
+Hotone,Pulze,Drum machine,Drum tempo MSB,"Selects the drum tempo range, then CC 63 sets the tempo within it",62,,0,2,,,,,,,0-based,CC62=0 with CC63=40-127 gives 40-127 BPM. CC62=1 with CC63=0-127 gives 128-255 BPM. CC62=2 with CC63=0-44 gives 256-300 BPM.,0: 40-127 BPM; 1: 128-255 BPM; 2: 256-300 BPM
+Hotone,Pulze,Drum machine,Drum tempo LSB,Sets the drum tempo within the range selected by CC 62,63,,0,127,,,,,,,0-based,See CC 62 for the BPM mapping.,0~127: Drum tempo LSB
+Hotone,Pulze,Drum machine,Drum tap tempo,,64,,0,127,,,,,,,0-based,,
+Hotone,Pulze,Drum machine,Drum tempo sync,,65,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Pulze,Drum machine,Drum volume,,66,,0,100,,,,,,,0-based,,0~100: Drum volume
+Hotone,Pulze,Drum machine,Drum style,,67,,0,99,,,,,,,0-based,,
+Hotone,Pulze,Tempo,Tone tempo MSB,"Selects the tone tempo range, then CC 75 sets the tempo within it",74,,0,2,,,,,,,0-based,CC74=0 with CC75=40-127 gives 40-127 BPM. CC74=1 with CC75=0-127 gives 128-255 BPM. CC74=2 with CC75=0-44 gives 256-300 BPM.,0: 40-127 BPM; 1: 128-255 BPM; 2: 256-300 BPM
+Hotone,Pulze,Tempo,Tone tempo LSB,Sets the tone tempo within the range selected by CC 74,75,,0,127,,,,,,,0-based,See CC 74 for the BPM mapping.,0~127: Tone tempo LSB
+Hotone,Pulze,Tempo,Tone tap tempo,,76,,0,127,,,,,,,0-based,,

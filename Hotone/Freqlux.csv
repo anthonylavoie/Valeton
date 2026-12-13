@@ -1,0 +1,54 @@
+manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,cc_min_value,cc_max_value,cc_default_value,nrpn_msb,nrpn_lsb,nrpn_min_value,nrpn_max_value,nrpn_default_value,orientation,notes,usage
+Hotone,Freqlux,Presets,Bank MSB,"Bank select, followed by Program Change",14,,0,127,,,,,,,0-based,Presets 001-100 use CC14=0-63 then PC 0-99. Presets 101-200 use CC14=64-127 then PC 0-99.,0-63: Presets 001-100; 64-127: Presets 101-200
+Hotone,Freqlux,H 1,H 1 mode,,15,,0,4,,,,,,,0-based,The manual prints the values as CC 2=0 to CC 2=4 under CC 15.,0: Poly; 1: Key; 2: Detune; 3: Arp; 4: Mod only
+Hotone,Freqlux,H 1,H 1 level,,16,,0,127,,,,,,,0-based,,0~127: H 1 level
+Hotone,Freqlux,H 1,H 1 pitch,,17,,0,127,,,,,,,0-based,,0~127: H 1 pitch
+Hotone,Freqlux,H 1,H 1 tone,,18,,0,127,,,,,,,0-based,,0~127: H 1 tone
+Hotone,Freqlux,H 1,H 1 swell,,19,,0,127,,,,,,,0-based,,0~127: H 1 swell
+Hotone,Freqlux,H 1,H 1 pan,,20,,0,127,,,,,,,0-based,,0~127: H 1 pan
+Hotone,Freqlux,H 1,H 1 mod rate,,21,,0,127,,,,,,,0-based,,0~127: H 1 mod rate
+Hotone,Freqlux,H 1,H 1 mod depth,,22,,0,127,,,,,,,0-based,,0~127: H 1 mod depth
+Hotone,Freqlux,H 1,H 1 time (ms),,23,,0,127,,,,,,,0-based,,0~127: H 1 time (ms)
+Hotone,Freqlux,H 1,H 1 time (sync),,24,,0,127,,,,,,,0-based,The manual prints the values as CC 11=2~6 to CC 11=111~127 under CC 24. Values 0-1 are not described.,2-6: 1/16; 7-17: 1/8T; 18-29: 1/8D; 30-40: 1/8; 41-52: 1/4T; 53-63: 1/4D; 64-76: 1/4; 77-87: 1/2T; 88-99: 1/2D; 100-110: 1/2; 111-127: 1/1
+Hotone,Freqlux,H 1,H 1 feedback,,25,,0,127,,,,,,,0-based,,0~127: H 1 feedback
+Hotone,Freqlux,H 1,H 1 FX mix,,26,,0,127,,,,,,,0-based,,0~127: H 1 FX mix
+Hotone,Freqlux,H 1,H 1 drive,,27,,0,127,,,,,,,0-based,,0~127: H 1 drive
+Hotone,Freqlux,H 1,H 1 tremolo,,28,,0,127,,,,,,,0-based,,0~127: H 1 tremolo
+Hotone,Freqlux,H 2,H 2 mode,,29,,0,4,,,,,,,0-based,The manual prints the values as CC 2=0 to CC 2=4 under CC 29.,0: Poly; 1: Key; 2: Detune; 3: Arp; 4: Mod only
+Hotone,Freqlux,H 2,H 2 level,,30,,0,127,,,,,,,0-based,,0~127: H 2 level
+Hotone,Freqlux,H 2,H 2 pitch,,31,,0,127,,,,,,,0-based,,0~127: H 2 pitch
+Hotone,Freqlux,H 2,H 2 tone,,32,,0,127,,,,,,,0-based,,0~127: H 2 tone
+Hotone,Freqlux,H 2,H 2 swell,,33,,0,127,,,,,,,0-based,,0~127: H 2 swell
+Hotone,Freqlux,H 2,H 2 pan,,34,,0,127,,,,,,,0-based,,0~127: H 2 pan
+Hotone,Freqlux,H 2,H 2 mod rate,,35,,0,127,,,,,,,0-based,,0~127: H 2 mod rate
+Hotone,Freqlux,H 2,H 2 mod depth,,36,,0,127,,,,,,,0-based,,0~127: H 2 mod depth
+Hotone,Freqlux,H 2,H 2 time (ms),,37,,0,127,,,,,,,0-based,,0~127: H 2 time (ms)
+Hotone,Freqlux,H 2,H 2 time (sync),,38,,0,127,,,,,,,0-based,The manual prints the values as CC 11=2~6 to CC 11=111~127 under CC 38. Values 0-1 are not described.,2-6: 1/16; 7-17: 1/8T; 18-29: 1/8D; 30-40: 1/8; 41-52: 1/4T; 53-63: 1/4D; 64-76: 1/4; 77-87: 1/2T; 88-99: 1/2D; 100-110: 1/2; 111-127: 1/1
+Hotone,Freqlux,H 2,H 2 feedback,,39,,0,127,,,,,,,0-based,,0~127: H 2 feedback
+Hotone,Freqlux,H 2,H 2 FX mix,,40,,0,127,,,,,,,0-based,,0~127: H 2 FX mix
+Hotone,Freqlux,H 2,H 2 drive,,41,,0,127,,,,,,,0-based,,0~127: H 2 drive
+Hotone,Freqlux,H 2,H 2 tremolo,,42,,0,127,,,,,,,0-based,,0~127: H 2 tremolo
+Hotone,Freqlux,H 3,H 3 mode,,43,,0,4,,,,,,,0-based,The manual prints the values as CC 2=0 to CC 2=4 under CC 43.,0: Poly; 1: Key; 2: Detune; 3: Arp; 4: Mod only
+Hotone,Freqlux,H 3,H 3 level,,44,,0,127,,,,,,,0-based,,0~127: H 3 level
+Hotone,Freqlux,H 3,H 3 pitch,,45,,0,127,,,,,,,0-based,,0~127: H 3 pitch
+Hotone,Freqlux,H 3,H 3 tone,,46,,0,127,,,,,,,0-based,,0~127: H 3 tone
+Hotone,Freqlux,H 3,H 3 swell,,47,,0,127,,,,,,,0-based,,0~127: H 3 swell
+Hotone,Freqlux,H 3,H 3 pan,,48,,0,127,,,,,,,0-based,,0~127: H 3 pan
+Hotone,Freqlux,H 3,H 3 mod rate,,49,,0,127,,,,,,,0-based,,0~127: H 3 mod rate
+Hotone,Freqlux,H 3,H 3 mod depth,,50,,0,127,,,,,,,0-based,,0~127: H 3 mod depth
+Hotone,Freqlux,H 3,H 3 time (ms),,51,,0,127,,,,,,,0-based,,0~127: H 3 time (ms)
+Hotone,Freqlux,H 3,H 3 time (sync),,52,,0,127,,,,,,,0-based,The manual prints the values as CC 11=2~6 to CC 11=111~127 under CC 52. Values 0-1 are not described.,2-6: 1/16; 7-17: 1/8T; 18-29: 1/8D; 30-40: 1/8; 41-52: 1/4T; 53-63: 1/4D; 64-76: 1/4; 77-87: 1/2T; 88-99: 1/2D; 100-110: 1/2; 111-127: 1/1
+Hotone,Freqlux,H 3,H 3 feedback,,53,,0,127,,,,,,,0-based,,0~127: H 3 feedback
+Hotone,Freqlux,H 3,H 3 FX mix,,54,,0,127,,,,,,,0-based,,0~127: H 3 FX mix
+Hotone,Freqlux,H 3,H 3 drive,,55,,0,127,,,,,,,0-based,,0~127: H 3 drive
+Hotone,Freqlux,H 3,H 3 tremolo,,56,,0,127,,,,,,,0-based,,0~127: H 3 tremolo
+Hotone,Freqlux,Global,Global mix,,57,,0,127,,,,,,,0-based,,0~127: Global mix
+Hotone,Freqlux,Global,Flux attack,,58,,0,127,,,,,,,0-based,,0~127: Flux attack
+Hotone,Freqlux,Global,Flux release,,59,,0,127,,,,,,,0-based,,0~127: Flux release
+Hotone,Freqlux,Actions,Active on/off,,75,,0,127,,,,,,,0-based,,0-63: Active on; 64-127: Active off
+Hotone,Freqlux,Actions,Flux on/off,,76,,0,127,,,,,,,0-based,,0-63: Flux on; 64-127: Flux off
+Hotone,Freqlux,Actions,Auto flux (ATK) on/off,,77,,0,127,,,,,,,0-based,,0-63: Auto flux on (ATK); 64-127: Auto flux off
+Hotone,Freqlux,Actions,Auto flux (ATK+RLS) on/off,,78,,0,127,,,,,,,0-based,,0-63: Auto flux on (ATK+RLS); 64-127: Auto flux off
+Hotone,Freqlux,Actions,FS mode change,,79,,0,127,,,,,,,0-based,,0-63: Preset; 64-127: Control
+Hotone,Freqlux,Actions,Next preset,,80,,0,127,,,,,,,0-based,,
+Hotone,Freqlux,Actions,Previous preset,,81,,0,127,,,,,,,0-based,,

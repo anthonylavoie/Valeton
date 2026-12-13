@@ -1,0 +1,26 @@
+manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,cc_min_value,cc_max_value,cc_default_value,nrpn_msb,nrpn_lsb,nrpn_min_value,nrpn_max_value,nrpn_default_value,orientation,notes,usage
+Hotone,Verbera,Presets,Bank MSB,"Bank select, followed by Program Change",14,,0,127,,,,,,,0-based,"Presets 001-100 use CC14=0-63 then PC 0-99. Presets 101-200 use CC14=64-127 then PC 0-99. Standard MIDI table, used from firmware V1.2.1. The manual also documents a Legacy table selectable in MENU > MIDI FILE.",0-63: Presets 001-100; 64-127: Presets 101-200
+Hotone,Verbera,Parameters,IR mix,,15,,0,127,,,,,,,0-based,,0~127: IR mix
+Hotone,Verbera,Parameters,IR decay,,16,,0,127,,,,,,,0-based,,0~127: IR decay
+Hotone,Verbera,Parameters,IR attack,,17,,0,127,,,,,,,0-based,,0~127: IR attack
+Hotone,Verbera,Parameters,XR mix,,18,,0,127,,,,,,,0-based,,0~127: XR mix
+Hotone,Verbera,Parameters,XR decay,,19,,0,127,,,,,,,0-based,,0~127: XR decay
+Hotone,Verbera,Parameters,Global tone,,20,,0,127,,,,,,,0-based,,0~127: Global tone
+Hotone,Verbera,Parameters,Global pre-delay,,21,,0,127,,,,,,,0-based,,0~127: Global pre-delay
+Hotone,Verbera,Parameters,Global mod depth,,22,,0,127,,,,,,,0-based,,0~127: Global mod depth
+Hotone,Verbera,Parameters,Preset vol,,23,,0,24,,,,,,,0-based,,0~24: Preset vol
+Hotone,Verbera,Parameters,Octave vol,,24,,0,127,,,,,,,0-based,,0~127: Octave vol
+Hotone,Verbera,Parameters,IR drive,,25,,0,127,,,,,,,0-based,,0~127: IR drive
+Hotone,Verbera,Parameters,XR damp,,26,,0,127,,,,,,,0-based,,0~127: XR damp
+Hotone,Verbera,Parameters,MOD mix,,27,,0,127,,,,,,,0-based,,0~127: MOD mix
+Hotone,Verbera,Parameters,MOD select,,28,,0,1,,,,,,,0-based,The manual prints the values as CC 15=0 and CC 15=1 under CC 28.,0: Normal; 1: DeepSea
+Hotone,Verbera,Parameters,Tone model select,,29,,0,1,,,,,,,0-based,The manual prints the values as CC 16=0 and CC 16=1 under CC 29.,0: L/H pass; 1: Low pass
+Hotone,Verbera,Actions,Active on/off,,75,,,,,,,,,,0-based,,0-63: Active on; 64-127: Active off
+Hotone,Verbera,Actions,Freeze on/off,,76,,,,,,,,,,0-based,The manual prints the values as CC 75=0~63 and CC 75=64~127 under CC 76.,0-63: Freeze on; 64-127: Freeze off
+Hotone,Verbera,Actions,FS mode change,Toggles the footswitch mode between Preset and Control,77,,,,,,,,,,0-based,,
+Hotone,Verbera,Actions,Next preset,,78,,,,,,,,,,0-based,,
+Hotone,Verbera,Actions,Previous preset,,79,,,,,,,,,,0-based,,
+Hotone,Verbera,Actions,Next IR,,80,,,,,,,,,,0-based,,
+Hotone,Verbera,Actions,Previous IR,,81,,,,,,,,,,0-based,,
+Hotone,Verbera,Actions,Kill dry on/off,,82,,,,,,,,,,0-based,The manual prints the values as CC 75=0~63 and CC 75=64~127 under CC 82.,0-63: Kill dry on; 64-127: Kill dry off
+Hotone,Verbera,Actions,MNT freeze on/off,,83,,,,,,,,,,0-based,The manual prints the values as CC 75=0~63 and CC 75=64~127 under CC 83.,0-63: MNT freeze on; 64-127: MNT freeze off

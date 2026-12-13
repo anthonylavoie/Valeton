@@ -1,0 +1,60 @@
+manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,cc_min_value,cc_max_value,cc_default_value,nrpn_msb,nrpn_lsb,nrpn_min_value,nrpn_max_value,nrpn_default_value,orientation,notes,usage
+Hotone,Voclas,Presets,Bank MSB,"Bank select, followed by Program Change",14,,0,127,,,,,,,0-based,"Value range printed as 0~127. Presets F001-F100 use CC14=0, U001-U100 use CC14=1, U101-U200 use CC14=2, each followed by PC=1~100 as printed.",0: Presets F001-F100; 1: Presets U001-U100; 2: Presets U101-U200
+Hotone,Voclas,Presets,Preset volume,,15,,0,100,,,,,,,0-based,,0~100: Preset volume
+Hotone,Voclas,Expression pedal,Expression pedal,,16,,0,127,,,,,,,0-based,,0~127: Expression pedal
+Hotone,Voclas,Harmony,Scale mode,,17,,0,127,,,,,,,0-based,,0-20: Major; 21-41: Minor; 42-62: Melodic minor; 63-83: Pentatonic; 84-104: Blues; 105-127: Chromatic
+Hotone,Voclas,Harmony,Key selection,,18,,0,11,,,,,,,0-based,,0: C; 1: C#/Db; 2: D; 3: D#/Eb; 4: E; 5: F; 6: F#/Gb; 7: G; 8: G#/Ab; 9: A; 10: A#/Bb; 11: B
+Hotone,Voclas,Harmony,Snap on/off,,19,,0,127,,,,,,,0-based,,0-63: Snap on; 64-127: Snap off
+Hotone,Voclas,Presets,Preset down,,20,,0,127,,,,,,,0-based,,
+Hotone,Voclas,Presets,Preset up,,21,,0,127,,,,,,,0-based,,
+Hotone,Voclas,System,Unit footswitch mode,,22,,0,127,,,,,,,0-based,,0-63: Patch mode; 64-127: Control mode
+Hotone,Voclas,System,Main display mode,,23,,0,127,,,,,,,0-based,,0-42: Vocal; 43-85: Inst; 86-127: Mixer
+Hotone,Voclas,Quick access,Quick access para 1,,24,,0,127,,,,,,,0-based,"Supplement column says available in Looper, Tuner, Preset Setting and Global Setting (including Input EQ and Global EQ).",0~127: Quick access para 1
+Hotone,Voclas,Quick access,Quick access para 1 step,Quick access para 1 parameter adjustment,25,,0,127,,,,,,,0-based,"Supplement column says available in Looper, Tuner, Preset Setting and Global Setting (including Input EQ and Global EQ).",0-63: Turn down by 1 step; 64-127: Turn up by 1 step
+Hotone,Voclas,Quick access,Quick access para 2,,26,,0,127,,,,,,,0-based,"Supplement column says available in Looper, Tuner, Preset Setting and Global Setting (including Input EQ and Global EQ).",0~127: Quick access para 2
+Hotone,Voclas,Quick access,Quick access para 2 step,Quick access para 2 parameter adjustment,27,,0,127,,,,,,,0-based,"Supplement column says available in Looper, Tuner, Preset Setting and Global Setting (including Input EQ and Global EQ).",0-63: Turn down by 1 step; 64-127: Turn up by 1 step
+Hotone,Voclas,Quick access,Quick access para 3,,28,,0,127,,,,,,,0-based,"Supplement column says available in Looper, Tuner, Preset Setting and Global Setting (including Input EQ and Global EQ).",0~127: Quick access para 3
+Hotone,Voclas,Quick access,Quick access para 3 step,Quick access para 3 parameter adjustment,29,,0,127,,,,,,,0-based,"Supplement column says available in Looper, Tuner, Preset Setting and Global Setting (including Input EQ and Global EQ).",0-63: Turn down by 1 step; 64-127: Turn up by 1 step
+Hotone,Voclas,Harmony,Harmony algorithm switching,,30,,0,127,,,,,,,0-based,The MIDI list prints two different functions on CC 30 (Harmony algorithm switching and Effect module select). Both are kept as printed.,0-31: Harmony 1; 32-63: Harmony 2; 64-95: Harmony 3; 96-127: Mix 4
+Hotone,Voclas,Effect modules,Effect module select,,30,,0,11,,,,,,,0-based,The MIDI list prints two different functions on CC 30 (Harmony algorithm switching and Effect module select). Both are kept as printed.,0: EQ; 1: COMP; 2: MORPH; 3: HARMONY 1; 4: HARMONY 2; 5: HARMONY 3; 6: HARMONY MIX; 7: BOOST; 8: DOUBLE; 9: FX; 10: DELAY; 11: RVB BUS
+Hotone,Voclas,Effect modules,Effect module parameter 1,Adjusts parameter 1 of the selected effect module,31,,0,127,,,,,,,0-based,,0~127: Effect module parameter 1
+Hotone,Voclas,Effect modules,Effect module parameter 2,Adjusts parameter 2 of the selected effect module,32,,0,127,,,,,,,0-based,,0~127: Effect module parameter 2
+Hotone,Voclas,Effect modules,Effect module parameter 3,Adjusts parameter 3 of the selected effect module,33,,0,127,,,,,,,0-based,,0~127: Effect module parameter 3
+Hotone,Voclas,Effect modules,Effect module parameter 4,Adjusts parameter 4 of the selected effect module,34,,0,127,,,,,,,0-based,,0~127: Effect module parameter 4
+Hotone,Voclas,Effect modules,Effect module parameter 5,Adjusts parameter 5 of the selected effect module,35,,0,127,,,,,,,0-based,,0~127: Effect module parameter 5
+Hotone,Voclas,Effect modules,Effect module parameter 6,Adjusts parameter 6 of the selected effect module,36,,0,127,,,,,,,0-based,,0~127: Effect module parameter 6
+Hotone,Voclas,Effect modules,Effect module parameter 7,Adjusts parameter 7 of the selected effect module,37,,0,127,,,,,,,0-based,,0~127: Effect module parameter 7
+Hotone,Voclas,Effect modules,Effect module parameter 8,Adjusts parameter 8 of the selected effect module,38,,0,127,,,,,,,0-based,,0~127: Effect module parameter 8
+Hotone,Voclas,Effect modules,Effect module parameter 9,Adjusts parameter 9 of the selected effect module,39,,0,127,,,,,,,0-based,,0~127: Effect module parameter 9
+Hotone,Voclas,Effect modules,Effect module parameter 10,Adjusts parameter 10 of the selected effect module,40,,0,127,,,,,,,0-based,,0~127: Effect module parameter 10
+Hotone,Voclas,Effect modules,Effect module parameter 11,Adjusts parameter 11 of the selected effect module,41,,0,127,,,,,,,0-based,,0~127: Effect module parameter 11
+Hotone,Voclas,Effect modules,Effect module parameter 12,Adjusts parameter 12 of the selected effect module,42,,0,127,,,,,,,0-based,,0~127: Effect module parameter 12
+Hotone,Voclas,Effect modules,Effect module parameter 13,Adjusts parameter 13 of the selected effect module,43,,0,127,,,,,,,0-based,,0~127: Effect module parameter 13
+Hotone,Voclas,Effect modules,Effect module parameter 14,Adjusts parameter 14 of the selected effect module,44,,0,127,,,,,,,0-based,,0~127: Effect module parameter 14
+Hotone,Voclas,Effect modules,Effect module parameter 15,Adjusts parameter 15 of the selected effect module,45,,0,127,,,,,,,0-based,,0~127: Effect module parameter 15
+Hotone,Voclas,Effect modules,Effect module parameter 16,Adjusts parameter 16 of the selected effect module,46,,0,127,,,,,,,0-based,,0~127: Effect module parameter 16
+Hotone,Voclas,Effect modules,Effect module parameter 17,Adjusts parameter 17 of the selected effect module,47,,0,127,,,,,,,0-based,,0~127: Effect module parameter 17
+Hotone,Voclas,Effect modules,Effect module parameter 18,Adjusts parameter 18 of the selected effect module,48,,0,127,,,,,,,0-based,,0~127: Effect module parameter 18
+Hotone,Voclas,Effect modules,Effect module parameter 19,Adjusts parameter 19 of the selected effect module,49,,0,127,,,,,,,0-based,,0~127: Effect module parameter 19
+Hotone,Voclas,Effect modules,Effect module parameter 20,Adjusts parameter 20 of the selected effect module,50,,0,127,,,,,,,0-based,,0~127: Effect module parameter 20
+Hotone,Voclas,Effect modules,Effect module parameter 21,Adjusts parameter 21 of the selected effect module,51,,0,127,,,,,,,0-based,,0~127: Effect module parameter 21
+Hotone,Voclas,Effect modules,Effect module parameter 22,Adjusts parameter 22 of the selected effect module,52,,0,127,,,,,,,0-based,,0~127: Effect module parameter 22
+Hotone,Voclas,Effect slots,Slot EQ on/off,,53,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Voclas,Effect slots,Slot COMP on/off,,54,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Voclas,Effect slots,Slot MORPH on/off,,55,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Voclas,Effect slots,Slot HARMONY on/off,,56,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Voclas,Effect slots,Slot BOOST on/off,,57,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Voclas,Effect slots,Slot DOUBLE on/off,,58,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Voclas,Effect slots,Slot FX on/off,,59,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Voclas,Effect slots,Slot DELAY on/off,,60,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Voclas,Effect slots,Slot REVERB BUS on/off,,61,,0,127,,,,,,,0-based,CC 61 and CC 62 are both printed as Slot REVERB BUS ON/OFF in the MIDI list.,0-63: Off; 64-127: On
+Hotone,Voclas,Effect slots,Slot REVERB BUS on/off,,62,,0,127,,,,,,,0-based,CC 61 and CC 62 are both printed as Slot REVERB BUS ON/OFF in the MIDI list.,0-63: Off; 64-127: On
+Hotone,Voclas,Looper,Looper menu on/off,,63,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Hotone,Voclas,Looper,Looper rec/play,,64,,0,127,,,,,,,0-based,,
+Hotone,Voclas,Looper,Looper undo/redo,,65,,0,127,,,,,,,0-based,,
+Hotone,Voclas,Looper,Looper stop,,66,,0,127,,,,,,,0-based,,
+Hotone,Voclas,Looper,Looper clear,,67,,0,127,,,,,,,0-based,,
+Hotone,Voclas,Tempo,Tempo MSB,"Selects the tempo range, then CC 69 sets the tempo within it",68,,0,2,,,,,,,0-based,"The supplement prints CC58=0 with CC59=40-127 for 40-127 BPM, CC58=1 with CC59=0-127 for 128-255 BPM, CC58=2 with CC59=0-44 for 256-300 BPM, next to CC 68 and CC 69.",0: 40-127 BPM; 1: 128-255 BPM; 2: 256-300 BPM
+Hotone,Voclas,Tempo,Tempo LSB,Sets the tempo within the range selected by CC 68,69,,0,127,,,,,,,0-based,See CC 68 for the BPM mapping.,0~127: Tempo LSB
+Hotone,Voclas,Tempo,Tap tempo,,70,,0,127,,,,,,,0-based,,
+Hotone,Voclas,System,Screen lock/unlock,,71,,0,127,,,,,,,0-based,,0-63: Lock; 64-127: Unlock
